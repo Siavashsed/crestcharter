@@ -411,5 +411,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Charter Quote Is a Fiction, and Your Cash Plan Should Say So",
+    "slug": "general-finance-tips-charter-quotes",
+    "meta_description": "General finance tips from an adviser who rents jets, villas and yachts: price the all-in number, hold a buffer, and stop trusting the first quote.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/35283074/pexels-photo-35283074.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "ftc.gov",
+      "morningstar.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The Day Sanctions Seized Amadea, Charter Brokers Rewrote Their Contracts",
+    "slug": "2022-yacht-seizures-charter-contracts",
+    "meta_description": "In 2022 the seizure of Russian superyachts like Amadea and Dilbar changed how charter brokers vet owners, contracts and deposits. Here's what shifted.",
+    "date": "November 14, 2022",
+    "date_iso": "2022-11-14",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/12923480/pexels-photo-12923480.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "justice.gov",
+      "reuters.com",
+      "mckinsey.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
