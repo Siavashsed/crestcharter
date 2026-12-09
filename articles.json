@@ -552,5 +552,39 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Why Your Luxury Rental Budget Fails Before Wheels Leave the Ground",
+    "slug": "general-finance-tips-luxury-rentals-3",
+    "meta_description": "General finance tips from someone who has booked jets, villas and yachts: cap your all-in number, pay cash for rentals, and hold a separate buffer.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/4939378/pexels-photo-4939378.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Airbnb's December IPO Just Made Luxury Villa Rentals a Public Company Problem",
+    "slug": "airbnb-ipo-luxury-villa-rentals-2020",
+    "meta_description": "Airbnb prices its IPO at $68 after a brutal 2020. Here's what the listing means for luxury villa renters, brokers and owners heading into 2021.",
+    "date": "June 08, 2020",
+    "date_iso": "2020-06-08",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/28054874/pexels-photo-28054874.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sec.gov",
+      "reuters.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
