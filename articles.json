@@ -586,5 +586,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Charter Money Rules That Stop Rich People Bleeding Cash",
+    "slug": "general-finance-tips-luxury-spenders",
+    "meta_description": "General finance tips from a charter veteran: cash buffers, lease-versus-own math, and the habits that keep luxury spending from wrecking a balance sheet.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/23368214/pexels-photo-23368214.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "pnas.org"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
