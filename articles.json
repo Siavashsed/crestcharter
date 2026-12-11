@@ -603,5 +603,21 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Finance Habits Matter More Than the Charter Price",
+    "slug": "finance-tips-for-luxury-renters",
+    "meta_description": "Practical finance tips for luxury renters: price the full trip, protect your cash, and chase every deposit. Lessons from jets, villas and yachts.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/20196065/pexels-photo-20196065.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
