@@ -670,5 +670,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Finance Tips That Matter More Than Picking Winners",
+    "slug": "finance-tips-cash-buffer-first",
+    "meta_description": "Practical finance tips from a charter veteran: hold more cash, drop active fees, and price the whole trip before you sign anything.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Admiral Blake Morgan",
+    "image": "",
+    "outbound_links": [
+      "federalreserve.gov",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "2020 Made the Private Bubble the Only Luxury Worth Renting",
+    "slug": "2020-private-bubble-luxury-rentals",
+    "meta_description": "Private jets, villas and yachts all sold the same thing in 2020: a closed bubble. Here's what the pandemic rush meant for luxury rentals and what to expect next.",
+    "date": "December 01, 2020",
+    "date_iso": "2020-12-01",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/32953469/pexels-photo-32953469.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "iata.org",
+      "sec.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
