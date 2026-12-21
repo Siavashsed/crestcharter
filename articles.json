@@ -705,5 +705,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Cash Buffers Beat Hot Tips, Even for Yacht Charterers",
+    "slug": "cash-buffers-beat-hot-tips",
+    "meta_description": "General finance tips from a charter veteran: why liquidity beats stock picking, and how to budget for jets, villas and yachts without selling at a loss.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/34374830/pexels-photo-34374830.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
