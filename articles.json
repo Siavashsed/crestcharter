@@ -742,5 +742,47 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "That \u20ac100,000 Yacht Week Will Cost You \u20ac160,000",
+    "slug": "yacht-week-real-cost-finance-tips",
+    "meta_description": "Finance tips for jet, villa and yacht renters: budget the all-in cost, cap the extras and protect your deposit before you wire a cent.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/13264511/pexels-photo-13264511.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "myba-association.com",
+      "irs.gov",
+      "federalreserve.gov",
+      "ic3.gov",
+      "consumer.ftc.gov",
+      "ecfr.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The Bayesian Sank in Minutes. Charter Guests Should Ask Why",
+    "slug": "bayesian-sinking-2024-charter-questions",
+    "meta_description": "The Bayesian yacht sinking off Sicily in August 2024 killed seven. What it means for your next yacht charter and what to ask first.",
+    "date": "August 21, 2024",
+    "date_iso": "2024-08-21",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/41647929/pexels-photo-41647929.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "nssl.noaa.gov",
+      "marine.copernicus.eu",
+      "gov.uk",
+      "redensigngroup.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
