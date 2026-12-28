@@ -822,5 +822,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $42,000 Yacht Week Is Really a $60,000 Decision",
+    "slug": "yacht-villa-jet-finance-tips",
+    "meta_description": "Finance tips for jet, villa and yacht renters: budget 40% over the quote, protect your wires and keep a separate cash buffer.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/37879553/pexels-photo-37879553.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "ic3.gov",
+      "consumer.ftc.gov",
+      "ecfr.gov"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
