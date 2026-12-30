@@ -860,5 +860,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "That \u20ac30,000 Yacht Week Is Really a \u20ac46,000 Bill",
+    "slug": "finance-tips-real-cost-luxury-rentals",
+    "meta_description": "The finance tip luxury renters need: budget the full landed cost of a yacht, jet or villa, and hold the cash before you sign. Here's the math.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/41695695/pexels-photo-41695695.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "myba-association.com",
+      "irs.gov",
+      "federalreserve.gov",
+      "consumer.ftc.gov",
+      "ecfr.gov"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
