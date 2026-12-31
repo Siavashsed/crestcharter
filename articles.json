@@ -880,5 +880,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your \u20ac100,000 Yacht Week Is Really a \u20ac160,000 Decision",
+    "slug": "finance-tips-luxury-rental-real-cost",
+    "meta_description": "Finance tips for luxury rentals: price the extras, hold a cash buffer and check payment terms before you wire a deposit on a jet, villa or yacht.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Admiral Blake Morgan",
+    "image": "",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "consumer.ftc.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Protesters Chained Themselves to Jets. Charter Clients Should Pay Attention.",
+    "slug": "geneva-private-jet-protest-2023-charter",
+    "meta_description": "Geneva's May 2023 private jet protest changes what charter clients should ask before booking. Here's what happened and what to do now.",
+    "date": "March 21, 2023",
+    "date_iso": "2023-03-21",
+    "author": "Admiral Blake Morgan",
+    "image": "",
+    "outbound_links": [
+      "ebace.aero",
+      "greenpeace.org",
+      "transportenvironment.org",
+      "schiphol.com",
+      "legifrance.gouv.fr"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
