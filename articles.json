@@ -938,5 +938,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "My \u20ac24,000 Yacht Week Cost \u20ac36,720. Budget Backwards.",
+    "slug": "finance-tips-budget-luxury-rentals-backwards",
+    "meta_description": "General finance tips for luxury rentals: price the all-in total, hold a cash buffer and pay in ways you can dispute.",
+    "date": "January 02, 2027",
+    "date_iso": "2027-01-02",
+    "author": "Admiral Blake Morgan",
+    "image": "https://images.pexels.com/photos/37181135/pexels-photo-37181135.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov",
+      "consumer.ftc.gov"
+    ],
+    "posted_iso": "2027-01-02",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
